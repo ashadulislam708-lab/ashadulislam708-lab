@@ -8,7 +8,7 @@
 - Have built **web** apps targeting **multi-platform** and **cross-platform** ecosystems in **monolithic** and **microservices** architectures.
 
 #### What I'm doing?
-- 🏢 Working at **Bit Byte Technology as a Junior Software Engineer.**
+- 🏢 Working at **Bit Byte Technology as a Software Engineer.**
 
 - 🛠️ Working on **MERN , Web Application, ML**
 
@@ -16,7 +16,7 @@
 
 - 📚 Currently learning about **clean architecture, Microservices, System Design, DSA**
 
-- 👨‍💻 All of my projects are available at [ashadulislam708.com](ashadulislam708.com)
+- 👨‍💻 All of my projects are available at [ashadulmridha.com](ashadulmridha.com)
 
 - 💬 Ask me about **Web Api, MERN stack, JavaScript, AWS, Database**
 
